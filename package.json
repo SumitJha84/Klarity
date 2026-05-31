@@ -1,0 +1,18 @@
+{
+  "name": "kdg",
+  "version": "1.0.0",
+  "description": "KDG — Knowledge Dependency Graph, Brain Repair Kit",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && node listen.js",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^9.1.2",
+    "nodemon": "^3.1.9"
+  }
+}
